@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if you add any)
+node_modules/
+
+# Build files (if you add any)
+dist/
+build/
+
+# Keep images folder but ignore large files if needed
+# Uncomment if you want to ignore specific image types
+# *.psd
+# *.ai
+
